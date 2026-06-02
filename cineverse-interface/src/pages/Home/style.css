@@ -1,0 +1,228 @@
+.home {
+  background: #0b0b0f;
+  min-height: 100vh;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-bottom: 80px;
+}
+
+/* =========================
+   🎬 INTRO BRANDING
+========================= */
+.intro {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at center, #111 0%, #000 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: fadeOut 1.5s ease forwards;
+  animation-delay: 1.2s;
+}
+
+.logo-brand {
+  font-size: 3.8rem;
+  font-weight: 800;
+  letter-spacing: 6px;
+  color: #fff;
+  text-transform: uppercase;
+  animation: zoomIn 1.2s ease;
+  text-shadow: 0 0 25px rgba(255, 0, 80, 0.5);
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+/* =========================
+   🧠 HEADER BRANDING
+========================= */
+.header-brand {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.brand-glow {
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: 4px;
+  background: linear-gradient(90deg, #ff004c, #ff7a18, #ff004c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glowMove 4s linear infinite;
+}
+
+@keyframes glowMove {
+  0% {
+    filter: hue-rotate(0deg);
+  }
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}
+
+/* =========================
+   🔍 SEARCH
+========================= */
+.section-title {
+  margin: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ddd;
+}
+
+/* =========================
+   🎞️ GRIDS
+========================= */
+.movies-grid,
+.trending-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+  padding: 0 16px;
+}
+
+/* =========================
+   🎬 CARDS
+========================= */
+.trending-card {
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  text-align: center;
+}
+
+.trending-card:hover {
+  transform: scale(1.05);
+}
+
+.trending-card img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease;
+}
+
+.trending-card h3 {
+  font-size: 0.85rem;
+  margin-top: 6px;
+  color: #ccc;
+}
+
+/* =========================
+   🎬 MOVIE GRID (SEARCH)
+========================= */
+.movies-grid > div {
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.movies-grid > div:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   🎥 MOVIE VIEW (DETALHE)
+========================= */
+.movie-view {
+  padding: 20px;
+}
+
+.back-btn {
+  background: transparent;
+  border: 1px solid #333;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.2s;
+}
+
+.back-btn:hover {
+  background: #222;
+}
+
+.movie-view-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.movie-view-poster {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7);
+}
+
+.movie-view-info h1 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.movie-view-info p {
+  color: #bbb;
+  line-height: 1.4;
+}
+
+.movie-view-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.movie-view-actions button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.movie-view-actions button:first-child {
+  background: #ff004c;
+  color: #fff;
+}
+
+.movie-view-actions button:last-child {
+  background: #222;
+  color: #fff;
+}
+
+.movie-view-actions button:hover {
+  transform: scale(1.03);
+}
+
+/* =========================
+   📱 RESPONSIVO
+========================= */
+@media (min-width: 768px) {
+  .movie-view-content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .movie-view-poster {
+    width: 300px;
+  }
+
+  .movie-view-info {
+    flex: 1;
+  }
+}

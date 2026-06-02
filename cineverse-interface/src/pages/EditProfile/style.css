@@ -1,0 +1,98 @@
+.edit-profile {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #120a24 0%, #07060d 60%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.edit-card {
+  width: 100%;
+  max-width: 460px;
+
+  background: rgba(20, 20, 30, 0.6);
+  border: 1px solid rgba(124, 58, 237, 0.25);
+
+  border-radius: 22px;
+  padding: 25px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+.edit-card h1 {
+  color: white;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.preview {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  display: block;
+  margin: 0 auto;
+
+  border: 2px solid rgba(124, 58, 237, 0.4);
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.25);
+}
+
+.edit-card input,
+.edit-card textarea {
+  background: rgba(15, 15, 25, 0.7);
+  border: 1px solid rgba(124, 58, 237, 0.2);
+
+  border-radius: 14px;
+  padding: 14px;
+
+  color: white;
+  outline: none;
+
+  transition: all 0.3s ease;
+}
+
+.edit-card input:focus,
+.edit-card textarea:focus {
+  border: 1px solid rgba(124, 58, 237, 0.6);
+  box-shadow: 0 0 15px rgba(124, 58, 237, 0.25);
+  transform: translateY(-1px);
+}
+
+.edit-card textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+.edit-card button {
+  background: linear-gradient(135deg, #7c3aed, #5b21b6);
+  color: white;
+
+  border: none;
+  padding: 14px;
+  border-radius: 14px;
+
+  font-weight: 600;
+  cursor: pointer;
+
+  box-shadow: 0 0 15px rgba(124, 58, 237, 0.25);
+  transition: all 0.3s ease;
+}
+
+.edit-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 25px rgba(124, 58, 237, 0.45);
+}
+
+.edit-card button:active {
+  transform: scale(0.98);
+}

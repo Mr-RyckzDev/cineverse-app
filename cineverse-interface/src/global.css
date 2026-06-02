@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #07060d;
+  --bg-2: #0b0814;
+  --primary: #6d28d9;
+  --primary-2: #4c1d95;
+  --text: #ffffff;
+  --muted: rgba(255, 255, 255, 0.7);
+  --glass: rgba(255, 255, 255, 0.06);
+  --border: rgba(124, 58, 237, 0.25);
+  --glow: rgba(124, 58, 237, 0.4);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #120a24 0%, var(--bg) 55%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: 0.25s ease;
+}
+
+input {
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--primary), var(--primary-2));
+  border-radius: 10px;
+  box-shadow: 0 0 10px var(--glow);
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
